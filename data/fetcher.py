@@ -17,6 +17,11 @@ def fetch_ohlcv(exchange, timeframe: str, limit: int = 100) -> pd.DataFrame:
     df = pd.DataFrame(candles, columns=["timestamp", "open", "high", "low", "close", "volume"])
     df["timestamp"] = pd.to_datetime(df["timestamp"], unit="ms", utc=True)
     df = df.drop_duplicates(subset="timestamp").sort_values("timestamp").reset_index(drop=True)
+
+    # 마지막 행은 현재 진행 중인 미완성 봉이므로 제거
+    if len(df) > 1:
+        df = df.iloc[:-1].reset_index(drop=True)
+
     return df
 
 
