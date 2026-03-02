@@ -117,9 +117,10 @@ def _save_daily_perf(date: str, exchange: Exchange):
         pnl = sum(t.get("pnl", 0) or 0 for t in trades)
         fees = sum(t.get("fee", 0) or 0 for t in trades)
         balance = exchange.get_balance()
+        starting_balance = balance - pnl + fees
         peak = db.get_peak_balance() or balance
         mdd = (peak - balance) / peak * 100 if peak > 0 else 0
-        db.save_daily_performance(date, balance, total, wins, losses, pnl, fees, mdd)
+        db.save_daily_performance(date, starting_balance, balance, total, wins, losses, pnl, fees, mdd)
     except Exception as e:
         logger.error(f"Failed to save daily performance: {e}")
 
@@ -335,13 +336,11 @@ def run_cycle(exchange: Exchange, order_mgr: OrderManager, notifier: TelegramNot
             else:
                 # Risk check.
                 if settings.PAPER_TRADING:
-                    peak = max(balance, settings.PAPER_INITIAL_BALANCE)
-                    daily_pnl = 0.0
-                    recent = []
+                    peak = max(db.get_peak_balance() or balance, settings.PAPER_INITIAL_BALANCE)
                 else:
                     peak = db.get_peak_balance() or balance
-                    daily_pnl = get_daily_pnl()
-                    recent = get_recent_results()
+                daily_pnl = get_daily_pnl()
+                recent = get_recent_results()
 
                 risk = validate_entry(balance, peak, daily_pnl, recent)
                 if not risk.allowed:

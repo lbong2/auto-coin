@@ -196,6 +196,7 @@ def set_state(key: str, value: str):
 
 def save_daily_performance(
     date: str,
+    starting_balance: float,
     ending_balance: float,
     total_trades: int,
     winning_trades: int,
@@ -208,10 +209,10 @@ def save_daily_performance(
     conn = get_connection()
     conn.execute(
         """INSERT OR REPLACE INTO daily_performance
-        (date, ending_balance, total_trades, winning_trades, losing_trades,
+        (date, starting_balance, ending_balance, total_trades, winning_trades, losing_trades,
          total_pnl, total_fees, max_drawdown)
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?)""",
-        (date, ending_balance, total_trades, winning_trades, losing_trades,
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+        (date, starting_balance, ending_balance, total_trades, winning_trades, losing_trades,
          total_pnl, total_fees, max_drawdown),
     )
     conn.commit()

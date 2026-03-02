@@ -128,6 +128,7 @@ class TestDailyPerformance:
         """일별 성과 저장"""
         db.save_daily_performance(
             date="2026-01-15",
+            starting_balance=100.0,
             ending_balance=105.0,
             total_trades=3,
             winning_trades=2,
@@ -139,6 +140,7 @@ class TestDailyPerformance:
         # upsert 테스트
         db.save_daily_performance(
             date="2026-01-15",
+            starting_balance=100.0,
             ending_balance=108.0,
             total_trades=5,
             winning_trades=3,
