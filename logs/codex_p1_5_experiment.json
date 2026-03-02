@@ -1,0 +1,79 @@
+{
+  "dataset_info": {
+    "days_arg": 90,
+    "candles_1h": 1999,
+    "candles_4h": 900,
+    "start_1h": "2025-10-03 04:00:00+00:00",
+    "end_1h": "2025-12-25 10:00:00+00:00"
+  },
+  "confirm_compare_90d": {
+    "confirm_0": {
+      "return_pct": 6.75,
+      "trades": 12,
+      "win_rate": 50.0,
+      "pf": 1.97,
+      "mdd_pct": 6.17,
+      "sharpe": 2.24
+    },
+    "confirm_1": {
+      "return_pct": 1.68,
+      "trades": 9,
+      "win_rate": 33.33,
+      "pf": 1.29,
+      "mdd_pct": 6.03,
+      "sharpe": 1.43
+    }
+  },
+  "chop_compare_90d": {
+    "no_lock_no_penalty": {
+      "return_pct": 6.75,
+      "trades": 12,
+      "win_rate": 50.0,
+      "pf": 1.97,
+      "mdd_pct": 6.17,
+      "sharpe": 2.24
+    },
+    "penalty_1": {
+      "return_pct": 1.63,
+      "trades": 11,
+      "win_rate": 45.45,
+      "pf": 1.23,
+      "mdd_pct": 6.71,
+      "sharpe": 0.99
+    },
+    "lock_on": {
+      "return_pct": 4.34,
+      "trades": 10,
+      "win_rate": 50.0,
+      "pf": 1.82,
+      "mdd_pct": 5.68,
+      "sharpe": 1.55
+    }
+  },
+  "ema_compare_90d": {
+    "ema_9_21": {
+      "return_pct": 6.75,
+      "trades": 12,
+      "win_rate": 50.0,
+      "pf": 1.97,
+      "mdd_pct": 6.17,
+      "sharpe": 2.24
+    },
+    "ema_8_23": {
+      "return_pct": 2.33,
+      "trades": 10,
+      "win_rate": 40.0,
+      "pf": 1.37,
+      "mdd_pct": 6.25,
+      "sharpe": 1.09
+    },
+    "ema_10_26": {
+      "return_pct": 0.09,
+      "trades": 15,
+      "win_rate": 40.0,
+      "pf": 1.03,
+      "mdd_pct": 7.47,
+      "sharpe": 0.55
+    }
+  }
+}

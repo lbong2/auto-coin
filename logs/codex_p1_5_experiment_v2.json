@@ -1,0 +1,83 @@
+{
+  "dataset_info": {
+    "days_arg": 90,
+    "candles_1h": 1999,
+    "candles_4h": 900,
+    "start_1h": "2025-10-03 04:00:00+00:00",
+    "end_1h": "2025-12-25 10:00:00+00:00"
+  },
+  "cases_90d": {
+    "base": {
+      "return_pct": 6.75,
+      "trades": 12,
+      "win_rate": 50.0,
+      "pf": 1.97,
+      "mdd_pct": 6.17,
+      "sharpe": 2.24,
+      "confirm_events": 0,
+      "avg_confirm_delay_bars": 0.0,
+      "avg_confirm_slippage_atr": 0.0,
+      "median_confirm_slippage_atr": 0.0
+    },
+    "confirm_1": {
+      "return_pct": 1.68,
+      "trades": 9,
+      "win_rate": 33.33,
+      "pf": 1.29,
+      "mdd_pct": 6.03,
+      "sharpe": 1.43,
+      "confirm_events": 5,
+      "avg_confirm_delay_bars": 1.0,
+      "avg_confirm_slippage_atr": 0.2388,
+      "median_confirm_slippage_atr": 0.2162
+    },
+    "chop_penalty_1": {
+      "return_pct": 1.63,
+      "trades": 11,
+      "win_rate": 45.45,
+      "pf": 1.23,
+      "mdd_pct": 6.71,
+      "sharpe": 0.99,
+      "confirm_events": 0,
+      "avg_confirm_delay_bars": 0.0,
+      "avg_confirm_slippage_atr": 0.0,
+      "median_confirm_slippage_atr": 0.0
+    },
+    "chop_lock_on": {
+      "return_pct": 4.34,
+      "trades": 10,
+      "win_rate": 50.0,
+      "pf": 1.82,
+      "mdd_pct": 5.68,
+      "sharpe": 1.55,
+      "confirm_events": 0,
+      "avg_confirm_delay_bars": 0.0,
+      "avg_confirm_slippage_atr": 0.0,
+      "median_confirm_slippage_atr": 0.0
+    },
+    "chop_min5": {
+      "return_pct": 1.63,
+      "trades": 11,
+      "win_rate": 45.45,
+      "pf": 1.23,
+      "mdd_pct": 6.71,
+      "sharpe": 0.99,
+      "confirm_events": 0,
+      "avg_confirm_delay_bars": 0.0,
+      "avg_confirm_slippage_atr": 0.0,
+      "median_confirm_slippage_atr": 0.0
+    },
+    "chop_min5_confirm1": {
+      "return_pct": 2.74,
+      "trades": 8,
+      "win_rate": 37.5,
+      "pf": 1.52,
+      "mdd_pct": 5.21,
+      "sharpe": 1.43,
+      "confirm_events": 6,
+      "avg_confirm_delay_bars": 1.0,
+      "avg_confirm_slippage_atr": -0.004,
+      "median_confirm_slippage_atr": 0.132
+    }
+  }
+}

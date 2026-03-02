@@ -1,0 +1,618 @@
+{
+  "generated_at_utc": "2026-03-02T04:07:33.772223+00:00",
+  "session_analysis": {
+    "30": {
+      "min_trades": 3,
+      "rows": [
+        {
+          "hour": 7,
+          "count": 1,
+          "total_pnl": -2.0748,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 12,
+          "count": 1,
+          "total_pnl": 3.8904,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 14,
+          "count": 1,
+          "total_pnl": -2.0952,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 17,
+          "count": 1,
+          "total_pnl": -2.0697,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 19,
+          "count": 1,
+          "total_pnl": -1.3019,
+          "win_rate": 0.0,
+          "pf": 0.0
+        }
+      ],
+      "bad_hours": []
+    },
+    "90": {
+      "min_trades": 3,
+      "rows": [
+        {
+          "hour": 0,
+          "count": 3,
+          "total_pnl": 8.5259,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 1,
+          "count": 4,
+          "total_pnl": 5.8221,
+          "win_rate": 75.0,
+          "pf": 3.2443
+        },
+        {
+          "hour": 2,
+          "count": 2,
+          "total_pnl": -2.7559,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 3,
+          "count": 1,
+          "total_pnl": -1.5928,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 5,
+          "count": 2,
+          "total_pnl": -1.5637,
+          "win_rate": 50.0,
+          "pf": 0.3576
+        },
+        {
+          "hour": 6,
+          "count": 1,
+          "total_pnl": -2.3666,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 7,
+          "count": 2,
+          "total_pnl": -3.3359,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 8,
+          "count": 2,
+          "total_pnl": -2.2823,
+          "win_rate": 50.0,
+          "pf": 0.0447
+        },
+        {
+          "hour": 9,
+          "count": 2,
+          "total_pnl": 4.0602,
+          "win_rate": 50.0,
+          "pf": 9.7017
+        },
+        {
+          "hour": 11,
+          "count": 2,
+          "total_pnl": 2.1209,
+          "win_rate": 50.0,
+          "pf": 1.8889
+        },
+        {
+          "hour": 13,
+          "count": 3,
+          "total_pnl": 5.5636,
+          "win_rate": 66.67,
+          "pf": 3.3075
+        },
+        {
+          "hour": 14,
+          "count": 2,
+          "total_pnl": 7.1763,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 16,
+          "count": 2,
+          "total_pnl": -2.5869,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 17,
+          "count": 3,
+          "total_pnl": 2.9467,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 18,
+          "count": 2,
+          "total_pnl": -0.9,
+          "win_rate": 50.0,
+          "pf": 0.6513
+        },
+        {
+          "hour": 19,
+          "count": 1,
+          "total_pnl": -0.0954,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 20,
+          "count": 2,
+          "total_pnl": 4.6501,
+          "win_rate": 50.0,
+          "pf": 32.5475
+        },
+        {
+          "hour": 21,
+          "count": 1,
+          "total_pnl": 1.1808,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 22,
+          "count": 1,
+          "total_pnl": -2.6526,
+          "win_rate": 0.0,
+          "pf": 0.0
+        }
+      ],
+      "bad_hours": []
+    },
+    "180": {
+      "min_trades": 3,
+      "rows": [
+        {
+          "hour": 0,
+          "count": 1,
+          "total_pnl": 0.2238,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 1,
+          "count": 1,
+          "total_pnl": -2.1513,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 3,
+          "count": 1,
+          "total_pnl": -2.2063,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 5,
+          "count": 1,
+          "total_pnl": -2.0753,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 9,
+          "count": 1,
+          "total_pnl": 3.8373,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 13,
+          "count": 1,
+          "total_pnl": -2.174,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 15,
+          "count": 1,
+          "total_pnl": -0.4637,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 16,
+          "count": 1,
+          "total_pnl": 0.7143,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 17,
+          "count": 1,
+          "total_pnl": 1.7596,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 18,
+          "count": 1,
+          "total_pnl": -2.1021,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "hour": 19,
+          "count": 1,
+          "total_pnl": 0.5601,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 20,
+          "count": 2,
+          "total_pnl": -0.0549,
+          "win_rate": 50.0,
+          "pf": 0.9451
+        },
+        {
+          "hour": 22,
+          "count": 1,
+          "total_pnl": 0.6183,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "hour": 23,
+          "count": 1,
+          "total_pnl": 1.5066,
+          "win_rate": 100.0,
+          "pf": "inf"
+        }
+      ],
+      "bad_hours": []
+    }
+  },
+  "exit_analysis": {
+    "30": {
+      "rows": [
+        {
+          "exit_reason": "SL",
+          "count": 3,
+          "total_pnl": -6.2397,
+          "avg_pnl": -2.0799,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "exit_reason": "SIGNAL",
+          "count": 1,
+          "total_pnl": -1.3019,
+          "avg_pnl": -1.3019,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "exit_reason": "TP",
+          "count": 1,
+          "total_pnl": 3.8904,
+          "avg_pnl": 3.8904,
+          "win_rate": 100.0,
+          "pf": "inf"
+        }
+      ],
+      "worst_reason": {
+        "exit_reason": "SL",
+        "count": 3,
+        "total_pnl": -6.2397,
+        "avg_pnl": -2.0799,
+        "win_rate": 0.0,
+        "pf": 0.0
+      }
+    },
+    "90": {
+      "rows": [
+        {
+          "exit_reason": "SL",
+          "count": 11,
+          "total_pnl": -27.0406,
+          "avg_pnl": -2.4582,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "exit_reason": "SIGNAL",
+          "count": 9,
+          "total_pnl": -1.4992,
+          "avg_pnl": -0.1666,
+          "win_rate": 55.56,
+          "pf": 0.5561
+        },
+        {
+          "exit_reason": "RSI_EXTREME",
+          "count": 10,
+          "total_pnl": 14.864,
+          "avg_pnl": 1.4864,
+          "win_rate": 70.0,
+          "pf": 40.2812
+        },
+        {
+          "exit_reason": "TP",
+          "count": 8,
+          "total_pnl": 35.5903,
+          "avg_pnl": 4.4488,
+          "win_rate": 100.0,
+          "pf": "inf"
+        }
+      ],
+      "worst_reason": {
+        "exit_reason": "SL",
+        "count": 11,
+        "total_pnl": -27.0406,
+        "avg_pnl": -2.4582,
+        "win_rate": 0.0,
+        "pf": 0.0
+      }
+    },
+    "180": {
+      "rows": [
+        {
+          "exit_reason": "SL",
+          "count": 5,
+          "total_pnl": -10.709,
+          "avg_pnl": -2.1418,
+          "win_rate": 0.0,
+          "pf": 0.0
+        },
+        {
+          "exit_reason": "SIGNAL",
+          "count": 4,
+          "total_pnl": -0.5257,
+          "avg_pnl": -0.1314,
+          "win_rate": 50.0,
+          "pf": 0.6409
+        },
+        {
+          "exit_reason": "TP",
+          "count": 1,
+          "total_pnl": 3.8373,
+          "avg_pnl": 3.8373,
+          "win_rate": 100.0,
+          "pf": "inf"
+        },
+        {
+          "exit_reason": "RSI_EXTREME",
+          "count": 5,
+          "total_pnl": 5.3898,
+          "avg_pnl": 1.078,
+          "win_rate": 100.0,
+          "pf": "inf"
+        }
+      ],
+      "worst_reason": {
+        "exit_reason": "SL",
+        "count": 5,
+        "total_pnl": -10.709,
+        "avg_pnl": -2.1418,
+        "win_rate": 0.0,
+        "pf": 0.0
+      }
+    }
+  },
+  "ema_sweep": {
+    "30": {
+      "candidates": {
+        "ema_9_21": {
+          "return_pct": -3.78,
+          "trades": 5,
+          "win_rate": 20.0,
+          "pf": 0.52,
+          "mdd_pct": 5.48,
+          "sharpe": -5.58,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 30,
+          "effective_bars": 720,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-08-27 12:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        },
+        "ema_10_23": {
+          "return_pct": -3.71,
+          "trades": 5,
+          "win_rate": 20.0,
+          "pf": 0.52,
+          "mdd_pct": 5.41,
+          "sharpe": -5.52,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 30,
+          "effective_bars": 720,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-08-27 12:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        },
+        "ema_8_23": {
+          "return_pct": -3.78,
+          "trades": 5,
+          "win_rate": 20.0,
+          "pf": 0.52,
+          "mdd_pct": 5.48,
+          "sharpe": -5.58,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 30,
+          "effective_bars": 720,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-08-27 12:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        }
+      },
+      "best": "ema_10_23"
+    },
+    "90": {
+      "candidates": {
+        "ema_9_21": {
+          "return_pct": 20.83,
+          "trades": 38,
+          "win_rate": 52.63,
+          "pf": 1.71,
+          "mdd_pct": 8.18,
+          "sharpe": 2.7,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 90,
+          "effective_bars": 1999,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-07-05 05:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        },
+        "ema_10_23": {
+          "return_pct": 14.75,
+          "trades": 22,
+          "win_rate": 54.55,
+          "pf": 2.35,
+          "mdd_pct": 4.35,
+          "sharpe": 3.19,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 90,
+          "effective_bars": 1999,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-07-05 05:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        },
+        "ema_8_23": {
+          "return_pct": 13.1,
+          "trades": 22,
+          "win_rate": 54.55,
+          "pf": 2.02,
+          "mdd_pct": 5.63,
+          "sharpe": 2.82,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 90,
+          "effective_bars": 1999,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-07-05 05:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        }
+      },
+      "best": "ema_9_21"
+    },
+    "180": {
+      "candidates": {
+        "ema_9_21": {
+          "return_pct": -2.55,
+          "trades": 15,
+          "win_rate": 53.33,
+          "pf": 0.84,
+          "mdd_pct": 7.99,
+          "sharpe": -1.32,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 180,
+          "effective_bars": 559,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-09-03 05:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        },
+        "ema_10_23": {
+          "return_pct": -2.32,
+          "trades": 14,
+          "win_rate": 50.0,
+          "pf": 0.84,
+          "mdd_pct": 7.6,
+          "sharpe": -1.15,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 180,
+          "effective_bars": 559,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-09-03 05:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        },
+        "ema_8_23": {
+          "return_pct": -3.86,
+          "trades": 14,
+          "win_rate": 50.0,
+          "pf": 0.72,
+          "mdd_pct": 8.01,
+          "sharpe": -1.94,
+          "confirm_events": 0,
+          "avg_confirm_delay_bars": 0.0,
+          "avg_confirm_slippage_atr": 0.0,
+          "requested_days": 180,
+          "effective_bars": 559,
+          "source_1h_bars": 1999,
+          "source_4h_bars": 1440,
+          "data_start": "2025-09-03 05:00:00+00:00",
+          "data_end": "2025-09-26 11:00:00+00:00"
+        }
+      },
+      "best": "ema_10_23"
+    }
+  },
+  "gates": {
+    "session_filter_candidate_hours": {
+      "30": [],
+      "90": [],
+      "180": []
+    },
+    "exit_focus_reason": {
+      "30": {
+        "exit_reason": "SL",
+        "count": 3,
+        "total_pnl": -6.2397,
+        "avg_pnl": -2.0799,
+        "win_rate": 0.0,
+        "pf": 0.0
+      },
+      "90": {
+        "exit_reason": "SL",
+        "count": 11,
+        "total_pnl": -27.0406,
+        "avg_pnl": -2.4582,
+        "win_rate": 0.0,
+        "pf": 0.0
+      },
+      "180": {
+        "exit_reason": "SL",
+        "count": 5,
+        "total_pnl": -10.709,
+        "avg_pnl": -2.1418,
+        "win_rate": 0.0,
+        "pf": 0.0
+      }
+    }
+  }
+}
